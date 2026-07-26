@@ -1,8 +1,8 @@
 # 🧋 BrewFlow — Online F&B Order & Delivery Operations Platform
 
 > **IT Business Analysis Portfolio Project**  
-> **Author:** [Điền Họ và Tên của bạn]  
-> **Role:** Lead Business Analyst  
+> **Author:** Nguuyen Quang Linh  
+> **Role:** IT Business Analyst  
 
 ---
 
