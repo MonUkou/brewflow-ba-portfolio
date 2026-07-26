@@ -1,4 +1,4 @@
-# 🧋 BrewFlow — Online F&B Order & Delivery Operations Platform
+# BrewFlow — Online F&B Order & Delivery Operations Platform
 
 > **IT Business Analysis Portfolio Project**  
 > **Author:** Nguuyen Quang Linh  
